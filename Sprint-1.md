@@ -37,7 +37,7 @@ Estimated Time = 16hrs  (8hrs for the larger, basic creatures, 8hrs for the smal
 Acceptance Criteria 1 = Final polycount should be between 1-2 thousand polygons for the completed model.  
 Acceptance Criteria 2 = The creatures should look like 3D recreations of the original designs.  
 Acceptance Criteria 3 = The models should be rigged so that they can later be animated.  
-Status = Nathan  
+Status = Nathan & Matt
 
 ---
 
@@ -59,15 +59,6 @@ Acceptance Criteria 2 = Each type of obstacle must have random variation.
 Acceptance Criteria 3 = Large tree obstacles must only spawn at the top of hills.  
 Acceptance Criteria 4 = Log obstacles must roll down hills and only spawn near the bottom of them.  
 Status = Alex
-
----
-
-
-Story = As a player I want large trees to be generated atop the hills in the game to serve as landmarks for navigation.  
-
-Estimated Time = 2hrs  
-Acceptance Criteria 1 =  
-Status = NULLIFIED
 
 ---
 
@@ -151,3 +142,9 @@ Acceptance Criteria 1 =
 Status = Conner
 
 ---
+
+Story = As a player, I want large trees to be generated atop the hills in the game to serve as landmarks for navigation.  
+  
+Estimated Time = 4hrs  
+Acceptance Criteria 2 = Final polycount should be between 5000-6000 polys.
+Status = Matt
