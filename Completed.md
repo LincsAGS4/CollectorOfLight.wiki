@@ -58,3 +58,11 @@ Acceptance Criteria 2 = Final polycount should be between 5000-6000 polys.
 Status = Matt
 
 ---
+
+Story = As a wheelchair user, I want the game to be controllable with a Kinect and my chair so that I don’t have to use a controller to engage with a movement game.  
+
+Estimated Time = 4hrs  
+Acceptance Criteria 1 =   
+Status = Conner
+
+---
