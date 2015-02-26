@@ -135,13 +135,7 @@ Status = Conner
 
 ---
 
-Story = As a player, I want large trees to be generated atop the hills in the game to serve as landmarks for navigation.  
-  
-Estimated Time = 4hrs  
-Acceptance Criteria 2 = Final polycount should be between 5000-6000 polys.
-Status = Matt
 
----
 
 Story = As a fan of textures, I would like all game models to be textured accurately and appropriately so that the game world looks more realistic.
 
