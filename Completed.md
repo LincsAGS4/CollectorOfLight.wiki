@@ -66,3 +66,13 @@ Acceptance Criteria 1 =
 Status = Conner
 
 ---
+
+Story = As someone who is easily distracted, I want multiple powerups in the game so that the I am doing more than just collecting light.  
+
+Estimated Time = 4hrs  
+Acceptance Criteria 1 = All four types of powerup can be spawned.  
+Acceptance Criteria 2 = All powerups interact with the player to produce the appropriate effect.  
+Acceptance Criteria 3 = The effect of powerups can be increased as stated in the design document.  
+Status = Alex  
+
+---
