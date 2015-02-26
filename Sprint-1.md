@@ -33,11 +33,14 @@ Status = Nathan & Matt
 
 ---
 
-System = The player must take damage when they collide with an object and the game should end when they run out of life, so that the game has an end condition.  
+Story = As Henry, I want an end condition in the game so my experiences are separated.  
 
 Estimated Time = 2hrs  
-Acceptance Criteria 1 =   
-Status = Pending  
+Acceptance Criteria 1 = Player takes damage when they hit obstacles.  
+Acceptance Criteria 2 = Player becomes disabled for a small amount of time when they hit an object so that they don't continuously hit the obstacle.  
+Acceptance Criteria 3 = Player becomes immune to obstacles for a short period of time after hitting one.  
+Acceptance Criteria 4 = Game ends when the player has no health left.  
+Status = Alex
 
 ---
 
@@ -71,14 +74,6 @@ Status = Alex
 
 ---
 
-Story = As a player, I want the powerups to be distributed amongst other game objects so that they're not simply in my path.  
-
-Estimated Time = 2hrs  
-Acceptance Criteria 1 =  
-Status = Pending  
-
----
-
 Story = As a challenge-seeker, I want there to be mobile obstacles (e.g. animals) that move around differently so that they're more challenging.  
 
 Estimated Time = 8hrs (2hrs / Animal AI)  
@@ -103,19 +98,22 @@ Status = Pending
 
 ---
 
-Story = As someone seeking immersion, I want the powerups to blend into the environment naturally so that it doesn't stand out and break immersion.  
+Story = As Brandon, I want the powerups to be distributed amongst obstacles so that they're not simply in my path and blend into the environment naturally rather than standing out and breaking immersion.  
 
 Estimated Time = 2hrs  
-Acceptance Criteria 1 =   
-Status = Pending  
+Acceptance Criteria 1 = Powerups generate over distance like the obstacles and light.  
+Acceptance Criteria 2 = Powerups only generate in close proximity to obstacles, but do not overlap obstacles.  
+Status = Alex  
 
 ---
 
-Story = As someone who is easily distracted, I want multiple collectibles in the game (e.g. powerups) so that the game is more than just collecting light.  
+Story = As someone who is easily distracted, I want multiple powerups in the game so that the I am doing more than just collecting light.  
 
 Estimated Time = 4hrs  
-Acceptance Criteria 1 =   
-Status = Pending  
+Acceptance Criteria 1 = All four types of powerup can be spawned.  
+Acceptance Criteria 2 = All powerups interact with the player to produce the appropriate effect.  
+Acceptance Criteria 3 = The effect of powerups can be increased as stated in the design document.  
+Status = Alex  
 
 ---
 
