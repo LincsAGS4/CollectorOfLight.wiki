@@ -125,15 +125,6 @@ Status = Conner
 
 ---
 
-Story = As a wheelchair user, I want the game to be controllable with a Kinect and my chair so that I don’t have to use a controller to engage with a movement game.  
-
-Estimated Time = 4hrs  
-Acceptance Criteria 1 =   
-Status = Conner
-
----
-
-
 
 Story = As a fan of textures, I would like all game models to be textured accurately and appropriately so that the game world looks more realistic.
 
