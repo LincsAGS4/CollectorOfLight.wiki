@@ -148,3 +148,14 @@ Story = As a player, I want large trees to be generated atop the hills in the ga
 Estimated Time = 4hrs  
 Acceptance Criteria 2 = Final polycount should be between 5000-6000 polys.
 Status = Matt
+
+---
+
+Story = As a fan of textures, I would like all game models to be textured accurately and appropriately so that the game world looks more realistic.
+
+Estimated Time = 16 Hrs ( 4 Hrs Trees and Objects, 8 Hrs Big Animals, 4 Hrs Small Animals )  
+Acceptance Criteria 1 = Textures for objects and animals must represent the colours specified in the design document.  
+Acceptance Criteria 2 = Textures must look believable and as realistic as possible.
+Status = Matt & Nathan
+
+---  
