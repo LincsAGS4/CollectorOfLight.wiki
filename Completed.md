@@ -50,3 +50,11 @@ Acceptance Criteria 3 = The model should be rigged for later animation.
 Status = Matt  
 
 ---
+
+Story = As a player, I want large trees to be generated atop the hills in the game to serve as landmarks for navigation.  
+  
+Estimated Time = 4hrs  
+Acceptance Criteria 2 = Final polycount should be between 5000-6000 polys.
+Status = Matt
+
+---
