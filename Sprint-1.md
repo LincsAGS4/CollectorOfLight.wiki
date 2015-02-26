@@ -85,15 +85,6 @@ Status = Pending
 
 ---
 
-Story = As Brandon, I want the powerups to be distributed amongst obstacles so that they're not simply in my path and blend into the environment naturally rather than standing out and breaking immersion.  
-
-Estimated Time = 2hrs  
-Acceptance Criteria 1 = Powerups generate over distance like the obstacles and light.  
-Acceptance Criteria 2 = Powerups only generate in close proximity to obstacles, but do not overlap obstacles.  
-Status = Alex  
-
----
-
 Story = As a wheelchair user, I want the menu to be navigable with the wheelchair so that I don't have to pick up a controller to navigate the menus after playing the game without one.  
 
 Estimated Time = 2hrs  
