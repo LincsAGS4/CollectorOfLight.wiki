@@ -155,7 +155,7 @@ Story = As a fan of textures, I would like all game models to be textured accura
 
 Estimated Time = 16 Hrs ( 4 Hrs Trees and Objects, 8 Hrs Big Animals, 4 Hrs Small Animals )  
 Acceptance Criteria 1 = Textures for objects and animals must represent the colours specified in the design document.  
-Acceptance Criteria 2 = Textures must look believable and as realistic as possible.
+Acceptance Criteria 2 = Textures must look believable and as realistic as possible.  
 Status = Matt & Nathan
 
 ---  
