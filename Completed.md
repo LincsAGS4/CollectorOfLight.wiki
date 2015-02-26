@@ -76,3 +76,16 @@ Acceptance Criteria 3 = The effect of powerups can be increased as stated in the
 Status = Alex  
 
 ---
+
+Story = As Brandon, I want the game's obstacles to be varied so that the game world doesn't appear bland and repetitive.
+
+Estimated Time = 4hrs  
+Acceptance Criteria 1 = All five types of immobile obstacles must be implemented.  
+Acceptance Criteria 2 = Each type of obstacle must have random variation.
+Acceptance Criteria 3 = Large tree obstacles must only spawn at the top of hills.  
+Acceptance Criteria 4 = Log obstacles must roll down hills and only spawn near the bottom of them.  
+Status = Alex
+
+---
+
+
