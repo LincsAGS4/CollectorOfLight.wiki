@@ -1,13 +1,3 @@
-User Stories from any sprint go below once approved by the group
-
-(i.e. it has been agreed that all acceptance criteria have been met).
-
-Only the Scrum Master should edit this page.
-
----
-
----
-
 Story = As an explorative gamer, I want the game to have infinitely generating terrain so that I don't feel constrained within a limited game world.
 
 Estimated Time = 4hrs  
@@ -94,6 +84,37 @@ Estimated Time = 2hrs
 Acceptance Criteria 1 = Powerups generate over distance like the obstacles and light.  
 Acceptance Criteria 2 = Powerups only generate in close proximity to obstacles, but do not overlap obstacles.  
 Status = Alex  
+
+---
+
+System = The Ellek needs to move around and its speed should adjust to the steepness of the terrain.  
+
+Estimated Time = 4hrs  
+Acceptance Criteria 1 = The Ellek should move at a constant speed on flat surfaces.  
+Acceptance Criteria 2 = The Ellek's speed should adjust if it is moving on a slope (faster going downhill, slower going uphill).  
+Acceptance Criteria 3 = The speed at which the Ellek can turn should be constant, but adjustable through code.  
+Acceptance Criteria 4 = The Ellek's model should always be rotated relative to the surface it's travelling over.    
+Status = Conner  
+
+---
+
+Story = As Henry, I want an end condition in the game so my experiences are separated.  
+
+Estimated Time = 2hrs  
+Acceptance Criteria 1 = Player takes damage when they hit obstacles.  
+Acceptance Criteria 2 = Player becomes disabled for a small amount of time when they hit an object so that they don't continuously hit the obstacle.  
+Acceptance Criteria 3 = Player becomes immune to obstacles for a short period of time after hitting one.  
+Acceptance Criteria 4 = Game ends when the player has no health left.  
+Status = Alex  
+
+---
+
+Story = As a player, I want the game to be filled with obstacles so that the game is challenging.   
+
+Estimated Time = 4hrs  
+Acceptance Criteria 1 = Obstacles must be spawned in front of the player.
+Acceptance Criteria 2 = The rate of obstacle generation must scale with the amount of light the player has collected.
+Status = Alex
 
 ---
 
