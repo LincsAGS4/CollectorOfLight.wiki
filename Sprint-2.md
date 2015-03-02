@@ -10,7 +10,7 @@ Status = Matt
 Tasks:
 * Task 1 = Rework models to a higher quality.
 * Estimated Time = 8hrs
-* Acceptance Criteria 1 for Task 1 = 
+* Acceptance Criteria 1 for Task 1 =
 * Status = Matt  
   
 * Task 2 = UV map and texture animals.
@@ -20,7 +20,7 @@ Tasks:
 
 * Task 3 = Bone, rig and animate the animals.
 * Estimated Time = 4hrs
-* Acceptance Criteria 1 for Task 3 = 
+* Acceptance Criteria 1 for Task 3 =
 * Status = Matt  
 
 
