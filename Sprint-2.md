@@ -9,9 +9,9 @@ Acceptance Criteria 3 = The models should be rigged so that they can later be an
 Status = Matt  
 Tasks:
 * Task 1 = Rework models to a higher quality.
---* Estimated Time = 8hr  
---* Acceptance Criteria 1 for Task 1 =  
---* Status = Matt  
+⋅⋅* Estimated Time = 8hr  
+⋅⋅* Acceptance Criteria 1 for Task 1 =  
+⋅⋅* Status = Matt  
 * Task 2 = UV map and texture animals.
 --* Estimated Time = 4hrs  
 --* Acceptance Criteria 1 for Task 2 =  
