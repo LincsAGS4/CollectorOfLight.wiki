@@ -9,9 +9,9 @@ Acceptance Criteria 3 = The models should be rigged so that they can later be an
 Status = Pending
 Tasks:
 * Task 1 = Rework models to a higher quality.
-* * Estimated Time = hrs
-* * Acceptance Criteria 1 for Task 1 = 
-* * Status = Pending
+** Estimated Time = hrs
+* Acceptance Criteria 1 for Task 1 = 
+* Status = Pending
 
 
 ---
