@@ -8,9 +8,9 @@ Acceptance Criteria 2 = The creatures should look like 3D recreations of the ori
 Acceptance Criteria 3 = The models should be rigged so that they can later be animated.  
 Status = Matt  
 Tasks:
-* Task 1 = Rework models to a higher quality.  
+* Task 1 = Rework models to a higher quality.
 * Estimated Time = 8hrs
-* Acceptance Criteria 1 for Task 1 =   
+* Acceptance Criteria 1 for Task 1 = 
 * Status = Matt  
   
 * Task 2 = UV map and texture animals.
