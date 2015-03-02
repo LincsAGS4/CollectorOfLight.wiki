@@ -12,11 +12,11 @@ Tasks:
 ⋅⋅* Estimated Time = 8hr  
 ⋅⋅* Acceptance Criteria 1 for Task 1 =  
 ⋅⋅* Status = Matt  
-* Task 2 = UV map and texture animals.
+* Task 2 = UV map and texture animals.  
 --* Estimated Time = 4hrs  
 --* Acceptance Criteria 1 for Task 2 =  
 --* Status = Matt  
-* Task 3 = Bone, rig and animate the animals.
+* Task 3 = Bone, rig and animate the animals.  
 --* Estimated Time = 4hrs  
 --* Acceptance Criteria 1 for Task 3 =  
 --* Status = Matt  
@@ -24,53 +24,59 @@ Tasks:
 
 ---
 
-Story = As a player I want a random amount of fruit to be generated with the trees that rolls down the hills and serve as mobile obstacles.  
+Ready Story = As a player I want a random amount of fruit to be generated on the trees, that falls off and rolls down hills to serve as mobile obstacles.  
 
 Estimated Time = 2hrs  
 Acceptance Criteria 1 =  
-Status = Pending  
+Status = Ash
 
 ---
 
-Story = As a challenge-seeker, I want there to be mobile obstacles (e.g. animals) that move around differently so that they're more challenging.  
-
-Estimated Time = 8hrs (2hrs / Animal AI)  
-Acceptance Criteria 1 =  
-Status = Pending  
-
----
-
-Story = As someone seeking immersion, I want the animals in the game to move believably so that they don't seem out of place.  
+Ready Story = As someone seeking immersion, I want the animals in the game to move believably so that they don't seem out of place.  
 
 Estimated Time = 8hrs  (4hrs modelling, 4hrs texturing)  
 Acceptance Criteria 1 =  
+Status = Alex  
+
+---
+
+Ready Story = As someone seeking immersion, I want the flora to look organic and detailed so that those objects seem believable.  
+
+Estimated Time = 4hrs  
+Acceptance Criteria 1 =  
+Status = James  
+
+---
+
+Ready Story = As a <>, I want the landscape to look grassy and detailed so that I can be immersed in the game more easily.
+
+Estimated Time = 4 Hrs
+Acceptance Criteria 1 = 
+Status = Alex
+
+---  
+
+Story = As a visually impaired person, I want the user interface to be large and have high contrast so that I can interact with the game more easily.  
+
+Estimated Time = hrs  
+Acceptance Criteria 1 =   
+Status = Pending  
+
+---
+
+Story = As an art enthusiast, I want the environment created by the Ellek to be vivid and alive in contrast to the barren landscape, so that I have another reason to progress as the world becomes more visually appealing.  
+
+Estimated Time = hrs  
+Acceptance Criteria 1 =   
 Status = Pending  
 
 ---
 
 
+Story = As a fan of all things music i would like a digital download of the sountrack used within the game available for download.
 
-Story = As someone seeking immersion, I want the flora to look organic and detailed so that those objects seem believable.  
-
-Estimated Time = 8hrs  
-Acceptance Criteria 1 =    
-Status = Pending    
-
----
-
-Story = As a wheelchair user, I want the menu to be navigable with the wheelchair so that I don't have to pick up a controller to navigate the menus after playing the game without one.  
-
-Estimated Time = 2hrs  
-Acceptance Criteria 1 =   
-Status = Conner
+Estimated Time = hrs
+Acceptance Criteria 1 = 
+Status = Pending
 
 ---
-
-Story = As a fan of textures, I would like all game models to be textured accurately and appropriately so that the game world looks more realistic.
-
-Estimated Time = 16 Hrs ( 4 Hrs Trees and Objects, 8 Hrs Big Animals, 4 Hrs Small Animals )  
-Acceptance Criteria 1 = Textures for objects and animals must represent the colours specified in the design document.  
-Acceptance Criteria 2 = Textures must look believable and as realistic as possible.  
-Status = Matt & Nathan
-
----  
