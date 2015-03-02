@@ -7,3 +7,5 @@ The team are:
 <strike>[Nathan Johnson](https://nathanjjohnsonblog.wordpress.com/)</strike>  
 [Alexander Saye](https://acsaye.wordpress.com/)  
 <strike>[Conner Williams](https://adventuresingamedevelopment.wordpress.com/)</strike>  
+[Ashley Blake-Hood] (https://ashleyblakehoodgames.wordpress.com/)  
+[James Shapcott] (http://jshapcott.blogspot.co.uk/)
