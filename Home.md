@@ -4,6 +4,6 @@ We're working on a game called Collector of Light!
 
 The team are:  
 [Matt Connolly](https://mattgconnolly.wordpress.com)  
-[Nathan Johnson](https://nathanjjohnsonblog.wordpress.com/)  
+<strike>[Nathan Johnson](https://nathanjjohnsonblog.wordpress.com/)</strike>  
 [Alexander Saye](https://acsaye.wordpress.com/)  
 [Conner Williams](https://adventuresingamedevelopment.wordpress.com/)  
