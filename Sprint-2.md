@@ -8,10 +8,10 @@ Acceptance Criteria 2 = The creatures should look like 3D recreations of the ori
 Acceptance Criteria 3 = The models should be rigged so that they can later be animated.  
 Status = Pending
 Tasks:
-* Task 1 = Rework models to a higher quality.
+* Task 1 = Rework models to a higher quality.  
 ** Estimated Time = hrs
-* Acceptance Criteria 1 for Task 1 = 
-* Status = Pending
+* Acceptance Criteria 1 for Task 1 =   
+* Status = Pending  
 
 
 ---
