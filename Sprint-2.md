@@ -6,12 +6,22 @@ Estimated Time = 8hrs
 Acceptance Criteria 1 = Final polycount should be between 1-2 thousand polygons for the completed model.  
 Acceptance Criteria 2 = The creatures should look like 3D recreations of the original designs.  
 Acceptance Criteria 3 = The models should be rigged so that they can later be animated.  
-Status = Pending
+Status = Matt  
 Tasks:
 * Task 1 = Rework models to a higher quality.  
-** Estimated Time = hrs
+* Estimated Time = 8hrs
 * Acceptance Criteria 1 for Task 1 =   
-* Status = Pending  
+* Status = Matt  
+  
+* Task 2 = UV map and texture animals.
+* Estimated Time = 4hrs
+* Acceptance Criteria 1 for Task 2 =
+* Status = Matt  
+
+* Task 3 = Bone, rig and animate the animals.
+* Estimated Time = 4hrs
+* Acceptance Criteria 1 for Task 3 = 
+* Status = Matt  
 
 
 ---
