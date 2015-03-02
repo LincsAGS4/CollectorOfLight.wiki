@@ -6,4 +6,4 @@ The team are:
 [Matt Connolly](https://mattgconnolly.wordpress.com)  
 <strike>[Nathan Johnson](https://nathanjjohnsonblog.wordpress.com/)</strike>  
 [Alexander Saye](https://acsaye.wordpress.com/)  
-[Conner Williams](https://adventuresingamedevelopment.wordpress.com/)  
+<strike>[Conner Williams](https://adventuresingamedevelopment.wordpress.com/)</strike>  
