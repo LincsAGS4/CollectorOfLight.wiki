@@ -10,16 +10,16 @@ Status = Matt
 Tasks:
 * Task 1 = Rework models to a higher quality.  
   * Estimated Time = 8hr  
-⋅⋅* Acceptance Criteria 1 for Task 1 =  
-⋅⋅* Status = Matt  
+  * Acceptance Criteria 1 for Task 1 =  
+  * Status = Matt  
 * Task 2 = UV map and texture animals.  
---* Estimated Time = 4hrs  
---* Acceptance Criteria 1 for Task 2 =  
---* Status = Matt  
+  * Estimated Time = 4hrs  
+  * Acceptance Criteria 1 for Task 2 =  
+  * Status = Matt  
 * Task 3 = Bone, rig and animate the animals.  
---* Estimated Time = 4hrs  
---* Acceptance Criteria 1 for Task 3 =  
---* Status = Matt  
+  * Estimated Time = 4hrs  
+  * Acceptance Criteria 1 for Task 3 =  
+  * Status = Matt  
 
 
 ---
@@ -37,6 +37,27 @@ Ready Story = As someone seeking immersion, I want the animals in the game to mo
 Estimated Time = 8hrs
 Acceptance Criteria 1 =  
 Status = Alex  
+
+* Task 1 = Implement Snool AI. 
+  * Estimated Time = 2hr  
+  * Acceptance Criteria 1 for Task 1 =  
+  * Status = Alex  
+* Task 2 = Implement Piggum AI.
+  * Estimated Time = 2hrs  
+  * Acceptance Criteria 1 for Task 2 =  
+  * Status = Alex  
+* Task 3 = Implement Tribbet AI.
+  * Estimated Time = 2hrs  
+  * Acceptance Criteria 1 for Task 3 =  
+  * Status = Alex  
+* Task 4 = Implement Quirrel AI.
+  * Estimated Time = 2hrs  
+  * Acceptance Criteria 1 for Task 3 =  
+  * Status = Alex  
+* Task 5 = Implement Ellek AI.
+  * Estimated Time = 2hrs  
+  * Acceptance Criteria 1 for Task 5 =  
+  * Status = Alex  
 
 ---
 
