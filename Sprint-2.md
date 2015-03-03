@@ -37,7 +37,7 @@ Ready Story = As someone seeking immersion, I want the animals in the game to mo
 Estimated Time = 8hrs
 Acceptance Criteria 1 =  
 Status = Alex  
-
+Tasks:
 * Task 1 = Implement Snool AI. 
   * Estimated Time = 2hr  
   * Acceptance Criteria 1 for Task 1 =  
