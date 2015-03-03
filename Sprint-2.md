@@ -9,7 +9,7 @@ Acceptance Criteria 3 = The models should be rigged so that they can later be an
 Status = Matt  
 Tasks:
 * Task 1 = Rework models to a higher quality.  
-⋅⋅* Estimated Time = 8hr  
+    * Estimated Time = 8hr  
 ⋅⋅* Acceptance Criteria 1 for Task 1 =  
 ⋅⋅* Status = Matt  
 * Task 2 = UV map and texture animals.  
@@ -34,7 +34,7 @@ Status = Ash
 
 Ready Story = As someone seeking immersion, I want the animals in the game to move believably so that they don't seem out of place.  
 
-Estimated Time = 8hrs  (4hrs modelling, 4hrs texturing)  
+Estimated Time = 8hrs
 Acceptance Criteria 1 =  
 Status = Alex  
 
@@ -50,7 +50,7 @@ Status = James
 
 Ready Story = As a <>, I want the landscape to look grassy and detailed so that I can be immersed in the game more easily.
 
-Estimated Time = 4 Hrs
+Estimated Time = 4hrs
 Acceptance Criteria 1 = 
 Status = Alex
 
@@ -73,7 +73,7 @@ Status = Pending
 ---
 
 
-Story = As a fan of all things music i would like a digital download of the sountrack used within the game available for download.
+Story = As a fan of all things music i would like a digital download of the soundtrack used within the game available for download.
 
 Estimated Time = hrs
 Acceptance Criteria 1 = 
