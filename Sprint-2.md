@@ -101,3 +101,11 @@ Acceptance Criteria 1 =
 Status = Pending
 
 ---
+
+Story = As a player, I want to see and hear different effects for critical events such as taking damage and collecting power-ups, so that important information is made obvious to me.
+
+    Estimated Time = 4hrs
+    Acceptance Criteria 1 = 
+    Status = James
+
+--------
