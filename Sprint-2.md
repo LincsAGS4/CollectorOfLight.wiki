@@ -32,7 +32,7 @@ Status = Ash
 
 ---
 
-Ready Story = As someone seeking immersion, I want the animals in the game to move believably so that they don't seem out of place.  
+Ready Story = As someone seeking immersion (Brandon), I want the animals in the game to move believably so that they don't seem out of place.  
 
 Estimated Time = 8hrs
 Acceptance Criteria 1 =  
@@ -46,13 +46,13 @@ Tasks:
   * Estimated Time = 1hr  
   * Acceptance Criteria 1 for Task 2 =  
   * Status = Alex  
-* Task 4 = Implement Quirrel AI.
+* Task 3 = Implement Tribbet AI.
   * Estimated Time = 1hr  
   * Acceptance Criteria 1 for Task 3 =  
   * Status = Alex  
-* Task 3 = Implement Tribbet AI.
+* Task 4 = Implement Quirrel AI.
   * Estimated Time = 2hr  
-  * Acceptance Criteria 1 for Task 3 =  
+  * Acceptance Criteria 1 for Task 4 =  
   * Status = Alex  
 * Task 5 = Implement Ellek AI.
   * Estimated Time = 2hr  
