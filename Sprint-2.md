@@ -32,7 +32,7 @@ Status = Ash
 
 ---
 
-Ready Story = As someone seeking immersion (Brandon), I want the animals in the game to move believably so that they don't seem out of place.  
+Ready Story = As someone seeking immersion (Brandon), I want the animals in the game to move differently and believably so that they don't seem out of place.  
 
 Estimated Time = 8hrs
 Acceptance Criteria 1 =  
