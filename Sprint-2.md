@@ -24,11 +24,12 @@ Tasks:
 
 ---
 
-Ready Story = As a player I want a random amount of fruit to be generated on the trees, that falls off and rolls down hills to serve as mobile obstacles.  
+Ready Story = As Brandon I want a random amount of fruit to be generated on the trees, that falls off and rolls down hills to serve as mobile obstacles.  
 
-Estimated Time = 2hrs  
-Acceptance Criteria 1 =  
-Status = Ash
+Estimated Time = 4hrs  
+Acceptance Criteria 1 = Fruits spawn on Large trees and fall when the player gets close
+Acceptance Criteria 2 = Player affected when colliding with fruit as if they were an obstacle
+Status = Ashley
 
 ---
 
@@ -107,5 +108,23 @@ Story = As a player, I want to see and hear different effects for critical event
     Estimated Time = 4hrs
     Acceptance Criteria 1 = 
     Status = James
+
+---
+
+Ready Story = As Sophie I want the game to be on the latest technologies so I can play it at the highest quality
+
+    Estimated Time = 2hrs
+    Acceptance Criteria 1 = Project ported to newest version of engine
+    Acceptance Criteria 2 = Project runs on newest version of engine without breaking the game
+    Status = Ashley
+
+---
+
+Ready Story = As Brandon I want all the completed art to be put in to the game so I can see how the game will look
+
+Estimated Time = 2hrs
+Acceptance Criteria 1 = All available artwork is in the game
+Acceptance Criteria 2 = Art is to scale and does not look out of place
+Status = Ashley
 
 --------
