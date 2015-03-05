@@ -8,7 +8,7 @@ All updates to the wiki relating to the current week's work should be complete b
 
 Sprint 1 (obviously you need to use your own team's values here!)
 
-week 3 - 70 Hours remaining 
+week 3 - 90 Hours remaining 
 
 Note: Do not be tempted to move any stories into the next sprint before they have been discussed at the retrospective.
 
