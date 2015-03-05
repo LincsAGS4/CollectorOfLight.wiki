@@ -13,7 +13,7 @@ Tasks:
   * Acceptance Criteria 1 for Task 1 =  
   * Status = Matt  
 * Task 2 = Rework fruit/stone models to a higher quality.  
-  * Estimated Time = 2hrs
+  * Estimated Time = 4hrs
   * Acceptance Criteria 1 for Task 1 = Final Models should be between 1-2 thousand polygons for each completed model.  
   * Acceptance Criteria 2 = The models should look like 3D recreations of the original designs.  
   * Status = Matt  
