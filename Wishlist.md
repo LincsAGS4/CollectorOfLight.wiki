@@ -109,7 +109,7 @@ Story = As an animal expert, I want the creatures to be animated realistically a
 
 --------
 
-Story = As a herbologist i would like the he in game fauna to animate with wind appropriately and for fruit to roll realistically.
+Story = As a herbologist i would like the he in game flora to animate with wind appropriately and for fruit to roll realistically.
 
     Estimated Time = hrs
     Acceptance Criteria 1 = 
@@ -180,3 +180,81 @@ Story = As a casual gamer i would like the game play and controls to be simple s
     Status = Pending
 
 --------
+
+Story = As a <>, I want the hills to have thick grass so that the world looks nice?
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 =
+    Status = Pending
+
+--------
+
+Story = As a <>, I want light strings to appear on obstacles that sway in the wind so that the world looks magical.
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 =
+    Status = Pending
+
+--------
+
+Story = 
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 =
+    Status = Pending
+
+--------
+
+Story = 
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 =
+    Status = Pending
+
+--------
+
+Story = 
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 =
+    Status = Pending
+
+--------
+
+Story = 
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 =
+    Status = Pending
+
+--------
+
+Story = 
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 =
+    Status = Pending
+
+--------
+
+Story = 
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 =
+    Status = Pending
+
+--------
+
+Story = 
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 =
+    Status = Pending
+
+--------
+
+Story = 
+
+    Estimated Time = hrs
+    Acceptance Criteria 1 =
+    Status = Pending
