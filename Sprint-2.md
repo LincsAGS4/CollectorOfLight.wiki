@@ -2,7 +2,7 @@ Story = As someone seeking immersion, I want the animals in the game to fit the 
 
 
 Ready Story: As a fantasy gamer, I want a variety of fantasy fauna to live in the world, so the world that feels full of life and populated, and is more immersive.  
-Estimated Time = 20hrs  
+Estimated Time = 18hrs  
 Acceptance Criteria 1 = Final polycount should be between 1-2 thousand polygons for the completed model.  
 Acceptance Criteria 2 = The models should look like 3D recreations of the original designs.  
 Acceptance Criteria 3 = The models should be rigged so that they can later be animated.  
@@ -12,8 +12,8 @@ Tasks:
   * Estimated Time = 8hrs  
   * Acceptance Criteria 1 for Task 1 =  
   * Status = Matt  
-* Task 2 = Task 2 = Rework fruit/stone models to a higher quality.  
-  * Estimated Time = 4hrs
+* Task 2 = Rework fruit/stone models to a higher quality.  
+  * Estimated Time = 2hrs
   * Acceptance Criteria 1 for Task 1 = Final Models should be between 1-2 thousand polygons for each completed model.  
   * Acceptance Criteria 2 = The models should look like 3D recreations of the original designs.  
   * Status = Matt  
