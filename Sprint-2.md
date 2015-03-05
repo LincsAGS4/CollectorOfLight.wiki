@@ -2,7 +2,7 @@ Story = As someone seeking immersion, I want the animals in the game to fit the 
 
 
 Ready Story: As a fantasy gamer, I want a variety of fantasy fauna to live in the world, so the world that feels full of life and populated, and is more immersive.  
-Estimated Time = 18hrs  
+Estimated Time = 20hrs  
 Acceptance Criteria 1 = Final polycount should be between 1-2 thousand polygons for the completed model.  
 Acceptance Criteria 2 = The models should look like 3D recreations of the original designs.  
 Acceptance Criteria 3 = The models should be rigged so that they can later be animated.  
