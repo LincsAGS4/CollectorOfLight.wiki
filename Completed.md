@@ -118,4 +118,9 @@ Status = Alex
 
 ---
 
+Ready Story = As Brandon I want a random amount of fruit to be generated on the trees, that falls off and rolls down hills to serve as mobile obstacles.  
 
+Estimated Time = 4hrs  
+Acceptance Criteria 1 = Fruits spawn on Large trees and fall when the player gets close
+Acceptance Criteria 2 = Player affected when colliding with fruit as if they were an obstacle
+Status = Ashley
