@@ -125,4 +125,18 @@ Ready Story = As Brandon I want all the completed art to be put in to the game s
   Acceptance Criteria 2 = Art is to scale and does not look out of place
   Status = Ashley
 
---------
+--------  
+
+
+Story Needed  
+This Week  
+Putting SFX In - James - 4 Hours  
+Fixing Ground Snap - Alex - 2 Hours  
+Jumping Animation - Ash - 4 Hours  
+Models for ramps - James - 4 Hours  
+
+Progressive Object Spawning - 2 Hours  
+Fireflies Reworked - 2 Hours  
+Hidden Collectibles - 4 Hours - Model + Implement  
+Crash Light Effect + Object Despawn - 2 Hours  
+
