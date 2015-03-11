@@ -62,50 +62,50 @@ Tasks:
 
 Ready Story = As someone seeking immersion, I want the flora to look organic and detailed so that those objects seem believable.  
 
-Estimated Time = 4hrs  
-Acceptance Criteria 1 =  
-Status = James  
+ * Estimated Time = 4hrs  
+ * Acceptance Criteria 1 =  
+ * Status = James  
 
 ---
 
 Ready Story = As a <>, I want the landscape to look grassy and detailed so that I can be immersed in the game more easily.
 
-Estimated Time = 4hrs
-Acceptance Criteria 1 = 
-Status = Alex
+ * Estimated Time = 4hrs
+ * Acceptance Criteria 1 = 
+ * Status = Alex
 
 ---  
 
 Story = As a visually impaired person, I want the user interface to be large and have high contrast so that I can interact with the game more easily.  
 
-Estimated Time = hrs  
-Acceptance Criteria 1 =   
-Status = Pending  
+ * Estimated Time = hrs  
+ * Acceptance Criteria 1 =   
+ * Status = Pending  
 
 ---
 
 Story = As an art enthusiast, I want the environment created by the Ellek to be vivid and alive in contrast to the barren landscape, so that I have another reason to progress as the world becomes more visually appealing.  
 
-Estimated Time = hrs  
-Acceptance Criteria 1 =   
-Status = Pending  
+ * Estimated Time = hrs  
+ * Acceptance Criteria 1 =   
+ * Status = Pending  
 
 ---
 
 
 Story = As a fan of all things music i would like a digital download of the soundtrack used within the game available for download.
 
-Estimated Time = hrs
-Acceptance Criteria 1 = 
-Status = Pending
+ * Estimated Time = hrs
+ * Acceptance Criteria 1 = 
+ * Status = Pending
 
 ---
 
 Story = As a player, I want to see and hear different effects for critical events such as taking damage and collecting power-ups, so that important information is made obvious to me.
 
-    Estimated Time = 4hrs
-    Acceptance Criteria 1 = 
-    Status = James
+ * Estimated Time = 4hrs
+ * Acceptance Criteria 1 = 
+ * Status = James
 
 ---
 
