@@ -39,10 +39,12 @@ Ready Story = As someone seeking immersion, I want the flora to look organic and
 
 ---
 
-Ready Story = As a <>, I want the landscape to look grassy and detailed so that I can be immersed in the game more easily.
+Ready Story = As Brandon Lowe, I want the landscape to look like a flourishing grassy field so that I will be immersed in the natural looking environment.  
 
  * Estimated Time = 4hrs
- * Acceptance Criteria 1 = 
+ * Acceptance Criteria 1 = Landscape should be full of tall grass.
+ * Acceptance Criteria 2 = Grass should sway in the wind.
+ * Acceptance Criteria 3 = Grass should have variation to make it appear more natural.
  * Status = Alex
 
 ---  
