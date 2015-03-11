@@ -124,3 +124,34 @@ Estimated Time = 4hrs
 Acceptance Criteria 1 = Fruits spawn on Large trees and fall when the player gets close
 Acceptance Criteria 2 = Player affected when colliding with fruit as if they were an obstacle
 Status = Ashley
+
+---
+
+Ready Story = As someone seeking immersion (Brandon), I want the animals in the game to move differently and believably so that they don't seem out of place.  
+
+Estimated Time = 8hrs
+Acceptance Criteria 1 =  
+Status = Alex  
+Tasks:
+* Task 1 = Implement Snool AI. 
+  * Estimated Time = 1hr  
+  * Acceptance Criteria 1 for Task 1 =  
+  * Status = Alex  
+* Task 2 = Implement Piggum AI.
+  * Estimated Time = 1hr  
+  * Acceptance Criteria 1 for Task 2 =  
+  * Status = Alex  
+* Task 3 = Implement Tribbet AI.
+  * Estimated Time = 1hr  
+  * Acceptance Criteria 1 for Task 3 =  
+  * Status = Alex  
+* Task 4 = Implement Quirrel AI.
+  * Estimated Time = 2hr  
+  * Acceptance Criteria 1 for Task 4 =  
+  * Status = Alex  
+* Task 5 = Implement Ellek AI.
+  * Estimated Time = 2hr  
+  * Acceptance Criteria 1 for Task 5 =  
+  * Status = Alex  
+
+---
