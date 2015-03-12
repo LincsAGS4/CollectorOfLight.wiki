@@ -107,6 +107,15 @@ Tasks:
   * Acceptance Criteria 3 for Task 2 = Fireflies should move like flying insects.
   * Status = Pending  
 
+---
+
+Ready Story = As Henry I want the ability to jump off of certain obstacles so that I can avoid other objects on the ground
+
+ * Estimated Time = 4 hours
+ * Acceptance Criteria 1 = Jump animation with a trigger that can be activated by collisions with certain objects
+ * Acceptance Criteria 2 = Transition between jumping and running is smooth
+ * Status = Ashley
+
 --------  
 
 Story Needed  
