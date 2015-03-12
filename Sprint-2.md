@@ -39,16 +39,6 @@ Ready Story = As someone seeking immersion, I want the flora to look organic and
 
 ---
 
-Ready Story = As Brandon Lowe, I want the landscape to look like a flourishing grassy field so that I will be immersed in the natural looking environment.  
-
- * Estimated Time = 4hrs
- * Acceptance Criteria 1 = Landscape should be full of tall grass.
- * Acceptance Criteria 2 = Grass should sway in the wind.
- * Acceptance Criteria 3 = Grass should have variation to make it appear more natural.
- * Status = Alex
-
----  
-
 Story = As a visually impaired person, I want the user interface to be large and have high contrast so that I can interact with the game more easily.  
 
  * Estimated Time = hrs  
@@ -119,11 +109,9 @@ Tasks:
 
 --------  
 
-
 Story Needed  
 This Week  
 Putting SFX In - James - 4 Hours  
-Fixing Ground Snap - Alex - 2 Hours  
 Jumping Animation - Ash - 4 Hours  
 Models for ramps - James - 4 Hours  
 
