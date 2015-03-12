@@ -14,7 +14,7 @@ Sprint 2
 
 *     Week 0 - 96 hours
 *     Week 1 - 64 hours
-*     Week 2 - 40 hours
+*     Week 2 - 43 hours
 
 Sprint 3
 
