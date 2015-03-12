@@ -155,3 +155,24 @@ Tasks:
   * Status = Alex  
 
 ---
+
+Ready Story = As Brandon Lowe, I want the landscape to look like a flourishing grassy field so that I will be immersed in the natural looking environment.  
+
+ * Estimated Time = 4hrs
+ * Acceptance Criteria 1 = Landscape should be full of tall grass.
+ * Acceptance Criteria 2 = Grass should sway in the wind.
+ * Acceptance Criteria 3 = Grass should have variation to make it appear more natural.
+ * Status = Alex
+
+---  
+
+User Story = As Sophie, I want the collectables to be bright and obvious so that I can notice them from far away, making the game easier for me."
+ * Estimated Time = 2hrs
+ * Acceptance Criteria 1 = All collectables are easily noticeable.
+ * Status = Alex
+Tasks:
+* Task 1 = Appearance of Light Orbs.
+  * Estimated Time = 1hr  
+  * Acceptance Criteria 1 for Task 1 = Light orbs should be very bright.
+  * Acceptance Criteria 2 for Task 1 = Light orbs should look as they are described in the design document. 
+  * Status = Alex  
