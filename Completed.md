@@ -176,3 +176,12 @@ Tasks:
   * Acceptance Criteria 1 for Task 1 = Light orbs should be very bright.
   * Acceptance Criteria 2 for Task 1 = Light orbs should look as they are described in the design document. 
   * Status = Alex  
+
+---
+
+Ready Story = As Brandon I want all the completed art to be put in to the game so I can see how the game will look
+
+ * Estimated Time = 4hrs
+ * Acceptance Criteria 1 = All available artwork is in the game
+ * Acceptance Criteria 2 = Art is to scale and does not look out of place
+ * Status = Ashley
