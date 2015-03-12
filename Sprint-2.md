@@ -117,9 +117,13 @@ This Week
 Putting SFX In - James - 4 Hours  
 Jumping Animation - Ash - 4 Hours  
 Models for ramps - James - 4 Hours  
-
 Progressive Object Spawning - 2 Hours  
 Fireflies Reworked - 2 Hours  
 Hidden Collectibles - 4 Hours - Model + Implement  
 Crash Light Effect + Object Despawn - 2 Hours  
-
+Spawning Animals - 1 hour.
+GUI indication for collectable interaction.
+Fixing fruit & jumping - 1hr
+Texturing and animating animals.
+Ragdolling.
+Testing.
