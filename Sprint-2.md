@@ -84,15 +84,6 @@ Ready Story = As Sophie I want the game to be on the latest technologies so I ca
 
 ---
 
-Ready Story = As Brandon I want all the completed art to be put in to the game so I can see how the game will look
-
- * Estimated Time = 4hrs
- * Acceptance Criteria 1 = All available artwork is in the game
- * Acceptance Criteria 2 = Art is to scale and does not look out of place
- * Status = Ashley
-
----
-
 User Story = As Sophie, I want the collectables to be bright and obvious so that I can notice them from far away, making the game easier for me."
  * Estimated Time = 2hrs
  * Acceptance Criteria 1 = All collectables are easily noticeable.
@@ -102,7 +93,7 @@ Tasks:
   * Estimated Time = 1hr  
   * Acceptance Criteria 1 for Task 1 = Light orbs should be very bright.
   * Acceptance Criteria 2 for Task 1 = Light orbs should look as they are described in the design document. 
-  * Status = Alex  
+  * Status = Completed  
 * Task 2 = Appearance of Fireflies.
   * Estimated Time = 1hr  
   * Acceptance Criteria 1 for Task 2 = Fireflies should be bright.
