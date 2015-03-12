@@ -26,7 +26,7 @@ Tasks:
 * Task 4 = Bone, rig and animate the animals.  
   * Estimated Time = 4hrs  
   * Acceptance Criteria 1 for Task 4 = The animals should have a good bone structure running through all the parts that would need animating.  
-  *Acceptance Criteria 2 for Task 4 = The finished animations should look as realistic as possible to give the animals a more natural look.  
+  * Acceptance Criteria 2 for Task 4 = The finished animations should look as realistic as possible to give the animals a more natural look.  
   * Status = Matt  
 
 
