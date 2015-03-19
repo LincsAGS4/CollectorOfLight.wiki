@@ -193,7 +193,7 @@ Tasks:
   * Acceptance Criteria 1 for Task 1 = Light orbs should be very bright.
   * Acceptance Criteria 2 for Task 1 = Light orbs should look as they are described in the design document. 
   * Status = Alex  
-* Task 1 = Appearance of Fireflies.
+* Task 2 = Appearance of Fireflies.
   * Estimated Time = 1hr  
   * Acceptance Criteria 1 for Task 2 = Fireflies should fly around in an insect-like manner.
   * Acceptance Criteria 2 for Task 2 = Fireflies should look like flies, not fuzzy dots.
