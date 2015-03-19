@@ -87,6 +87,23 @@ Status = Alex
 
 ---
 
+Ready Story: As a fantasy gamer, I want a variety of fantasy fauna to live in the world, so the world that feels full of life and populated, and is more immersive.  
+Estimated Time = 8hrs  
+Acceptance Criteria 1 = Final polycount should be between 1-2 thousand polygons for the completed models.  
+Acceptance Criteria 2 = The models should look like 3D recreations of the original designs.  
+Status = Matt  
+
+---  
+
+Ready Story: As a fantasy gamer, I want the fantasy fauna to walk/move around like their corresponding animals.  
+Task 1 = Bone and Rig all animals for animating.  
+Task 2 = Animate the models using the rig provided from above.  
+Estimated Time = 4hrs  
+Acceptance Criteria 1 = The finished animations should look as realistic as possible to give the animals a more natural look.    
+Status = Matt  
+
+---
+
 System = The Ellek needs to move around and its speed should adjust to the steepness of the terrain.  
 
 Estimated Time = 4hrs  
