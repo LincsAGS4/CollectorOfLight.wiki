@@ -202,3 +202,47 @@ Ready Story = As Brandon I want all the completed art to be put in to the game s
  * Acceptance Criteria 1 = All available artwork is in the game
  * Acceptance Criteria 2 = Art is to scale and does not look out of place
  * Status = Ashley
+
+---
+
+Story = As Sophie, I want the game to lower its difficulty when I hit obstacles so that I can get better at the game at my own pace rather than hurtling towards obstacles over and over again.  
+
+ * Estimated Time = 2hrs
+ * Acceptance Criteria 1 =  Punishment for collision should be a loss of light, speed and object spawn-rate, not lives.
+ * Acceptance Criteria 2 = Light orbs should fly out of the player, scattering in a radius, when the player hits obstacles.
+ * Acceptance Criteria 3 = Player must be able to pick up the dropped light orbs.
+ * Status = Alex
+
+---
+
+Story = As an animal enthusiast, I want the animals to appear to act in herds so that I can see more of them acting like real animals and therefore be more immersed in the world.  
+
+ * Estimated Time = 1hr
+ * Acceptance Criteria 1 = Animals should spawn in small groups.
+ * Acceptance Criteria 2 = More animals should spawn when more light is collected.
+ * Acceptance Criteria 3 = A variety of animals should spawn, but there should be only one type of animal per group.
+ * Status = Alex
+
+---
+
+Story = As a gamer driven by high-score, I would like some form of rare collectable so that I can work towards collecting them for bonus points.  
+
+ * Estimated Time = 2hrs
+ * Acceptance Criteria 1: Hidden collectable model should look like a gem.
+ * Acceptance Criteria 2: Gem should have an intermittent sparkle effect.
+ * Acceptance Criteria 3: Gems should be able to take a random colour, but never be a similar colour to light orbs.
+ * Acceptance Criteria 4: As they are small, gems should be indicated by a faint column of light.
+ * Acceptance Criteria 5: Gem spawn rate should be constantly very low so they are rare.
+ * Status = Alex
+
+---
+
+Story = As a visually impaired person, I want the user interface to be large and simple so that all the information I need is easily visible without clutter.  
+
+ * Estimated Time = 1hr
+ * Acceptance Criteria 1: Light should be shown by a rotating light orb model.
+ * Acceptance Criteria 2: Gem should be shown by a rotating gem model.
+ * Acceptance Criteria 3: As the player collects light, a white vignette should fade in.
+ * Acceptance Criteria 4: The GUI should scale with the screen size and support both 16:9 and 4:3 aspect ratios.
+ * Acceptance Criteria 5: Any text should be very large and contrast the colours of the game.
+ * Status = Alex
