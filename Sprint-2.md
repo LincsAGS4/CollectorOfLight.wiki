@@ -2,10 +2,9 @@ Story = As someone seeking immersion, I want the animals in the game to fit the 
 
 
 Ready Story: As a fantasy gamer, I want a variety of fantasy fauna to live in the world, so the world that feels full of life and populated, and is more immersive.  
-Estimated Time = 20hrs  
-Acceptance Criteria 1 = Final polycount should be between 1-2 thousand polygons for the completed model.  
+Estimated Time = 8hrs  
+Acceptance Criteria 1 = Final polycount should be between 1-2 thousand polygons for the completed models.  
 Acceptance Criteria 2 = The models should look like 3D recreations of the original designs.  
-Acceptance Criteria 3 = The models should be rigged so that they can later be animated.  
 Status = Matt  
 Tasks:
 * Task 1 = Rework models to a higher quality.  
@@ -13,24 +12,21 @@ Tasks:
   * Acceptance Criteria 1 for Task 1 = Final Models should be between 1-2 thousand polygons for each completed model  
   * Acceptance Criteria 2 = The creatures should look like 3D recreations of the original designs   
   * Status = Matt  
-* Task 2 = Rework fruit/stone models to a higher quality.  
-  * Estimated Time = 4hrs
-  * Acceptance Criteria 1 for Task 1 = Final Models should be between 1-2 thousand polygons for each completed model.  
-  * Acceptance Criteria 2 = The models should look like 3D recreations of the original designs.  
+  
+Ready Story: As a fantasy gamer, I want the fantasy fauna to walk/move around like their corresponding animals.  
+Acceptance Criteria 1 = The models should be rigged so that they can later be animated.  
+  * Task 1 = Bone and Rig all animals for animating.  
+  * Task 2 = Animate the models using the rig provided from above.  
+  * Estimated Time = 4hrs   
+  * Acceptance Criteria 1 = The finished animations should look as realistic as possible to give the animals a more natural look.  
   * Status = Matt  
-* Task 3 = UV map and texture models.  
+
+Ready Story: As a fantasy gamer, I want the fantasy fauna to look as realistic as they within the world they live.   
+* Task 1 = UV map and texture models.  
   * Estimated Time = 4hrs  
   * Acceptance Criteria 1 for Task 3 = The models end result should resemble the colours the design brief has stated.  
   * Acceptance Criteria 2 for Task 3 = The textures should be as bright as possible to fit the games ‘light’ feel without being bright to look out of place.  
-  * Status = Matt  
-* Task 4 = Bone, rig and animate the animals.  
-  * Estimated Time = 4hrs  
-  * Acceptance Criteria 1 for Task 4 = The animals should have a good bone structure running through all the parts that would need animating.  
-  * Acceptance Criteria 2 for Task 4 = The finished animations should look as realistic as possible to give the animals a more natural look.  
-  * Status = Matt  
-
-
-
+  * Status = Pending  
 
 ---
 
