@@ -259,27 +259,27 @@ Story = As a visually impaired person, I want the user interface to be large and
 
 Story = As someone seeking immersion, I want the animals in the game to fit the game world so that the world seems cohesive. 
 
-Ready Story: As a fantasy gamer, I want a variety of fantasy fauna to live in the world, so the world that feels full of life and populated, and is more immersive.
- Estimated Time = 8hrs
- Acceptance Criteria 1 = Final polycount should be between 1-2 thousand polygons for the completed models.
- Acceptance Criteria 2 = The models should look like 3D recreations of the original designs.
- Status = Matt
- Tasks:
-•Task 1 = Rework models to a higher quality.
-◦Estimated Time = 8hrs
-◦Acceptance Criteria 1 for Task 1 = Final Models should be between 1-2 thousand polygons for each completed model
-◦Acceptance Criteria 2 = The creatures should look like 3D recreations of the original designs
-◦Status = Matt
+Ready Story: As a fantasy gamer, I want a variety of fantasy fauna to live in the world, so the world that feels full of life and populated, and is more immersive.  
+ * Estimated Time = 8hrs  
+ *  Acceptance Criteria 1 = Final polycount should be between 1-2 thousand polygons for the completed models.  
+ * Acceptance Criteria 2 = The models should look like 3D recreations of the original designs.  
+ * Status = Matt  
+ *  Tasks:  
+ * Task 1 = Rework models to a higher quality.  
+ * Estimated Time = 8hrs  
+ * Acceptance Criteria 1 for Task 1 = Final Models should be between 1-2 thousand polygons for each completed model  
+ * Acceptance Criteria 2 = The creatures should look like 3D recreations of the original designs  
+ * Status = Matt  
 
 
 
-Ready Story: As a fantasy gamer, I want the fantasy fauna to walk/move around like their corresponding animals.
- Acceptance Criteria 1 = The models should be rigged so that they can later be animated. 
-•Task 1 = Bone and Rig all animals for animating.
-•Task 2 = Animate the models using the rig provided from above.
-•Estimated Time = 4hrs
-•Acceptance Criteria 1 = The finished animations should look as realistic as possible to give the animals a more natural look.
-•Status = Matt
+Ready Story: As a fantasy gamer, I want the fantasy fauna to walk/move around like their corresponding animals.  
+ * Acceptance Criteria 1 = The models should be rigged so that they can later be animated.   
+ * Task 1 = Bone and Rig all animals for animating.  
+ * Task 2 = Animate the models using the rig provided from above.  
+ * Estimated Time = 4hrs  
+ * Acceptance Criteria 1 = The finished animations should look as realistic as possible to give the animals a more natural look.  
+ * Status = Matt  
 
 ---
 
