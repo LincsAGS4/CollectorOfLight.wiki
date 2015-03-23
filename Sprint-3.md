@@ -14,11 +14,11 @@ Ready Story: As a fantasy gamer, I want the fantasy fauna to look as realistic a
 
 Implement game overlay - Ashley - 2 hours  
 Refine turning - Ashley - 2 hours  
-Refine gem collection - Ashley - 2 hours 
-Scrum Mastering - Ashley - 2 hours 
+Refine gem collection - Ashley - 2 hours  
+Scrum Mastering - Ashley - 2 hours  
 
-Play test and report bugs - Luke - 4 hours 
-Create regression test table from test results - Luke - 4 hours
+Play test and report bugs - Luke - 4 hours  
+Create regression test table from test results - Luke - 4 hours  
 
 ---
 
