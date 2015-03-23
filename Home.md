@@ -8,5 +8,5 @@ The team are:
 [Alexander Saye](https://acsaye.wordpress.com/)  
 <strike>[Conner Williams](https://adventuresingamedevelopment.wordpress.com/)</strike>  
 [Ashley Blake-Hood] (https://ashleyblakehoodgames.wordpress.com/)  
-[James Shapcott] (http://jshapcott.blogspot.co.uk/)
+[James Shapcott] (http://jshapcott.blogspot.co.uk/)  
 [Adam Cane](https://adamcane.com/blog)  
