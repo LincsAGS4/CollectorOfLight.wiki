@@ -10,4 +10,4 @@ The team are:
 [Ashley Blake-Hood] (https://ashleyblakehoodgames.wordpress.com/)  
 [James Shapcott] (http://jshapcott.blogspot.co.uk/)  
 [Adam Cane](https://adamcane.com/blog)  
-[Luke Woodward](http://doabarrelroll.co/)  
+[Luke Woodward](https://lukewoodward10240738.wordpress.com/)  
