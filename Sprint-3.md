@@ -1,9 +1,9 @@
  Ready Story: As a fantasy gamer, I want the fantasy fauna to look as realistic as they within the world they live.   
-* Task 1 = UV map and texture models.  
+* UV map and texture models.  
   * Estimated Time = 4hrs  
-  * Acceptance Criteria 1 for Task 3 = The models end result should resemble the colours the design brief has stated.  
-  * Acceptance Criteria 2 for Task 3 = The textures should be as bright as possible to fit the games ‘light’ feel without being bright to look out of place.  
-  * Status = Pending  
+  * Acceptance Criteria 1 = The models end result should resemble the colours the design brief has stated.  
+  * Acceptance Criteria 2 = The textures should be as bright as possible to fit the games ‘light’ feel without being bright to look out of place.  
+  * Status = Adam  
 
 ---
 
@@ -32,13 +32,29 @@ Story = As a fan of all things music i would like a digital download of the soun
 
 --------  
 
+Story Needed Week 1
+
+Sounds need some adjusting - James - 2 hours
+Background music - James - 4 hours
+Testing sound, need test cases and regression tests - James - 2 hours
+
+Put finished models in to game - Adam - 2 hours
+Test collisions on models in game - Adam - 2 hours
+
+Implement game overlay - Ashley - 2 hour
+Refine turning - Ashley - 2 hours
+Refine gem collection - Ashley - 2 hour
+Scrum Mastering - Ashley - 2 hour
+
+---
+
+Story Needed Week 2
+
+
+
+
 Story Needed  
-This Week   
-Progressive Object Spawning - 2 Hours  
-Hidden Collectibles - 4 Hours - Model + Implement   
-GUI indication for collectable interaction.
-Fixing fruit & jumping - 1hr
-Texturing and animating animals.  
+This Week       
 Ragdolling.  
 Testing.  
 
@@ -46,7 +62,7 @@ Work Needed
 
 Fix object collisions  
 Gems are double hitting causing a +2 not a +1 to the score  
-Sounds need some adjusting  
+
 Models need putting in  
 Boned Ellek needs animating  
 Overlay needs fixing  
