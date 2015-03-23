@@ -3,12 +3,10 @@ Story Needed Week 1
 Sounds need some adjusting - James - 2 hours  
 Background music - James - 4 hours  
 Testing sound, need test cases and regression tests - James - 2 hours  
-
-Put finished models in to game - Adam - 2 hours  
-Test collisions on models in game - Adam - 2 hours  
+ 
 Ready Story: As a fantasy gamer, I want the fantasy fauna to look as realistic as they within the world they live.   
 * UV map and texture models.  
-  * Estimated Time = 4hrs  
+  * Estimated Time = 8hrs  
   * Acceptance Criteria 1 = The models end result should resemble the colours the design brief has stated.  
   * Acceptance Criteria 2 = The textures should be as bright as possible to fit the games ‘light’ feel without being bright to look out of place.  
   * Status = Adam
@@ -19,7 +17,8 @@ Refine turning - Ashley - 2 hours
 Refine gem collection - Ashley - 2 hours 
 Scrum Mastering - Ashley - 2 hours 
 
-Test and report bugs - Luke - 2 hours 
+Play test and report bugs - Luke - 4 hours 
+Create regression test table from test results - Luke - 4 hours
 
 ---
 
@@ -29,12 +28,14 @@ Animate Ellek - Ashley - 6 hour
   Task 1 - Running animation - 4 hours  
   Task 2 - Ragdolling Animation - 2 hours  
 Test animations - Ashley - 2 hours  
-
 Story = As an art enthusiast, I want the environment created by the Ellek to be vivid and alive in contrast to the barren landscape, so that I have another reason to progress as the world becomes more visually appealing. (Adjust colors on spawn)  
 
  * Estimated Time = 2 hrs  
  * Acceptance Criteria 1 = Models change color when they spawn  
  * Status = Ashley
+
+Put finished models in to game - Adam - 2 hours  
+Test collisions on models in game - Adam - 2 hours 
 
 Scrum mastering - Luke - 2 hrs
 
