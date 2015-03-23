@@ -253,3 +253,71 @@ Story = As a visually impaired person, I want the user interface to be large and
  * Acceptance Criteria 4: The GUI should scale with the screen size and support both 16:9 and 4:3 aspect ratios.
  * Acceptance Criteria 5: Any text should be very large and contrast the colours of the game.
  * Status = Alex
+
+---
+
+Story = As someone seeking immersion, I want the animals in the game to fit the game world so that the world seems cohesive. 
+
+Ready Story: As a fantasy gamer, I want a variety of fantasy fauna to live in the world, so the world that feels full of life and populated, and is more immersive.
+ Estimated Time = 8hrs
+ Acceptance Criteria 1 = Final polycount should be between 1-2 thousand polygons for the completed models.
+ Acceptance Criteria 2 = The models should look like 3D recreations of the original designs.
+ Status = Matt
+ Tasks:
+•Task 1 = Rework models to a higher quality.
+◦Estimated Time = 8hrs
+◦Acceptance Criteria 1 for Task 1 = Final Models should be between 1-2 thousand polygons for each completed model
+◦Acceptance Criteria 2 = The creatures should look like 3D recreations of the original designs
+◦Status = Matt
+
+
+
+Ready Story: As a fantasy gamer, I want the fantasy fauna to walk/move around like their corresponding animals.
+ Acceptance Criteria 1 = The models should be rigged so that they can later be animated. 
+•Task 1 = Bone and Rig all animals for animating.
+•Task 2 = Animate the models using the rig provided from above.
+•Estimated Time = 4hrs
+•Acceptance Criteria 1 = The finished animations should look as realistic as possible to give the animals a more natural look.
+•Status = Matt
+
+---
+
+Ready Story = As someone seeking immersion, I want the flora to look organic and detailed so that those objects seem believable.
+Estimated Time = 4hrsAcceptance Criteria 1 = Individual flowers to populate the world
+Acceptance Criteria 2 = Bushes to populate the world
+Acceptance Criteria 3 = Trees for the world
+Status = Completed
+
+---
+
+Story = As a player, I want to hear different effects for critical events such as taking damage and collecting power-ups, so that important information is made obvious to me.
+
+ Estimated Time = 4hrs
+ Acceptance Criteria 1 = Audio special effects are in the game project
+ Acceptance Criteria 2 = Audio special effects are triggered by the appropriate event
+ Acceptance Criteria 3 = Branch uploaded to Github
+ Acceptance Criteria 4 = Branch merged to Master
+ Status = Completed
+
+---
+
+User Story = As Sophie, I want the collectables to be bright and obvious so that I can notice them from far away, making the game easier for me."
+ * Estimated Time = 2hrs
+ * Acceptance Criteria 1 = All collectables are easily noticeable.
+ * Status = Alex
+Tasks:
+* Task 1 = Appearance of Light Orbs.
+  * Estimated Time = 1hr  
+  * Acceptance Criteria 1 for Task 1 = Light orbs should be very bright.
+  * Acceptance Criteria 2 for Task 1 = Light orbs should look as they are described in the design document. 
+  * Status = Completed  
+* Task 2 = Appearance of Fireflies.
+  * Estimated Time = 1hr  
+  * Acceptance Criteria 1 for Task 2 = Fireflies should be bright.
+  * Acceptance Criteria 2 for Task 2 = Fireflies should be distinguishable from light orbs.
+  * Acceptance Criteria 3 for Task 2 = Fireflies should move like flying insects.
+  * Status = Pending  
+
+---
+
+
