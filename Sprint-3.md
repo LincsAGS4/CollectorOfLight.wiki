@@ -14,16 +14,21 @@ Ready Story: As a fantasy gamer, I want the fantasy fauna to look as realistic a
   * Status = Adam
 
 
-Implement game overlay - Ashley - 2 hour  
+Implement game overlay - Ashley - 2 hours  
 Refine turning - Ashley - 2 hours  
-Refine gem collection - Ashley - 2 hour  
-Scrum Mastering - Ashley - 2 hour  
+Refine gem collection - Ashley - 2 hours 
+Scrum Mastering - Ashley - 2 hours 
+
+Test and report bugs - Luke - 2 hours 
 
 ---
 
 Story Needed Week 2
 
-
+Animate Ellek - Ashley - 6 hour
+Task 1 - Running animation - 4 hours
+Task 2 - Ragdolling Animation - 2 hours
+Test animations - Ashley - 2 hours
 
 Story = As an art enthusiast, I want the environment created by the Ellek to be vivid and alive in contrast to the barren landscape, so that I have another reason to progress as the world becomes more visually appealing. (Adjust colors on spawn)  
 
@@ -45,8 +50,8 @@ Story = As a fan of all things music I would like a digital download of the soun
  * Acceptance Criteria 1 = Zip file of all the music available for download
  * Status = James
 
+Scrum Mastering - Luke - 2 hours
+
 Story Needed  
-This Week       
-Ragdolling.  
-Testing.  
-Boned Ellek needs animating       
+This Week         
+Testing.         
