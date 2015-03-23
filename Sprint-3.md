@@ -41,3 +41,14 @@ Fixing fruit & jumping - 1hr
 Texturing and animating animals.
 Ragdolling.
 Testing.
+
+Work Needed
+
+Fix object collisions
+Gems are double hitting causing a +2 not a +1 to the score
+Sounds need some adjusting
+Models need putting in
+Boned Ellek needs animating
+Overlay needs fixing
+Turn velocity getting stuck one direction
+Models need texturing
