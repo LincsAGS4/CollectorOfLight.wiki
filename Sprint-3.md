@@ -38,9 +38,9 @@ Progressive Object Spawning - 2 Hours
 Hidden Collectibles - 4 Hours - Model + Implement   
 GUI indication for collectable interaction.
 Fixing fruit & jumping - 1hr
-Texturing and animating animals.
-Ragdolling.
-Testing.
+Texturing and animating animals.  
+Ragdolling.  
+Testing.  
 
 Work Needed
 
