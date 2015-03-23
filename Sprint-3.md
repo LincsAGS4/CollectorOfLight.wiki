@@ -25,10 +25,10 @@ Test and report bugs - Luke - 2 hours
 
 Story Needed Week 2
 
-Animate Ellek - Ashley - 6 hour
-Task 1 - Running animation - 4 hours
-Task 2 - Ragdolling Animation - 2 hours
-Test animations - Ashley - 2 hours
+Animate Ellek - Ashley - 6 hour  
+Task 1 - Running animation - 4 hours  
+Task 2 - Ragdolling Animation - 2 hours  
+Test animations - Ashley - 2 hours  
 
 Story = As an art enthusiast, I want the environment created by the Ellek to be vivid and alive in contrast to the barren landscape, so that I have another reason to progress as the world becomes more visually appealing. (Adjust colors on spawn)  
 
