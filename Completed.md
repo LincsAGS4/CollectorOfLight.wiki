@@ -301,56 +301,56 @@ Story = As a player, I want to hear different effects for critical events such a
 
 ---
 
-User Story = As Sophie, I want the collectables to be bright and obvious so that I can notice them from far away, making the game easier for me."
- * Estimated Time = 2hrs
- * Acceptance Criteria 1 = All collectables are easily noticeable.
- * Status = Alex
-Tasks:
-* Task 1 = Appearance of Light Orbs.
+User Story = As Sophie, I want the collectables to be bright and obvious so that I can notice them from far away, making the game easier for me."  
+ * Estimated Time = 2hrs  
+ * Acceptance Criteria 1 = All collectables are easily noticeable.  
+ * Status = Alex  
+Tasks:  
+* Task 1 = Appearance of Light Orbs.  
   * Estimated Time = 1hr  
-  * Acceptance Criteria 1 for Task 1 = Light orbs should be very bright.
-  * Acceptance Criteria 2 for Task 1 = Light orbs should look as they are described in the design document. 
-  * Status = Completed  
-* Task 2 = Appearance of Fireflies.
-  * Estimated Time = 1hr  
-  * Acceptance Criteria 1 for Task 2 = Fireflies should be bright.
-  * Acceptance Criteria 2 for Task 2 = Fireflies should be distinguishable from light orbs.
-  * Acceptance Criteria 3 for Task 2 = Fireflies should move like flying insects.
-  * Status = Pending  
+  * Acceptance Criteria 1 for Task 1 = Light orbs should be very bright.  
+  * Acceptance Criteria 2 for Task 1 = Light orbs should look as they are described in the design document.   
+  * Status = Completed    
+* Task 2 = Appearance of Fireflies.  
+  * Estimated Time = 1hr    
+  * Acceptance Criteria 1 for Task 2 = Fireflies should be bright.  
+  * Acceptance Criteria 2 for Task 2 = Fireflies should be distinguishable from light orbs.  
+  * Acceptance Criteria 3 for Task 2 = Fireflies should move like flying insects.  
+  * Status = Pending    
 
 ---
 
 Story = As a player, I want to hear a large selection of a variety of sounds. 
- * Estimated Time = 2 Hrs
- * Acceptance Criteria = A variety of audio effects are added to the game
- * Status = Completed
+ * Estimated Time = 2 Hrs  
+ * Acceptance Criteria = A variety of audio effects are added to the game  
+ * Status = Completed  
 
 ---
 
 User Story: “As Sophie, I want the game to lower its difficulty when I hit obstacles so that I can get better at the game at my own pace rather than hurtling towards obstacles over and over again.”
-◾Estimated Time = 2 hours.
-◾Acceptance Criteria 1: Punishment for collision should be a loss of light, speed and object spawn-rate, not lives.
-◾Acceptance Criteria 1: Light orbs should fly out of the player, scattering in a radius, when the player hits obstacles.
-◾Acceptance Criteria 2: Player must be able to pick up the dropped light orbs.
-◾Status: Accepted
+* Estimated Time = 2 hours.  
+* Acceptance Criteria 1: Punishment for collision should be a loss of light, speed and object spawn-rate, not lives.  
+* Acceptance Criteria 1: Light orbs should fly out of the player, scattering in a radius, when the player hits obstacles.  
+* Acceptance Criteria 2: Player must be able to pick up the dropped light orbs.  
+* Status: Accepted  
 
 ---
 
 Task 2: Appearance of Fireflies.
-◾Estimated Time = 1 hour.
-◾Acceptance Criteria 1: Fireflies should fly around in an insect-like manner.
-◾Acceptance Criteria 2: Fireflies should look like flies, not fuzzy dots.
-◾Acceptance Criteria 3: The area that the fireflies can be interacted with should be very bright and noticeable.
-◾Acceptance Criteria 4: The fireflies should be easily distinguishable from light orbs.
-◾Status: Accepted
+* Estimated Time = 1 hour.  
+* Acceptance Criteria 1: Fireflies should fly around in an insect-like manner.  
+* Acceptance Criteria 2: Fireflies should look like flies, not fuzzy dots.  
+* Acceptance Criteria 3: The area that the fireflies can be interacted with should be very bright and noticeable.  
+* Acceptance Criteria 4: The fireflies should be easily distinguishable from light orbs.  
+* Status: Accepted  
 
 ---
 
 User Story: “As an animal enthusiast, I want the animals to appear to act in herds so that I can see more of them acting like real animals and therefore be more immersed in the world.”
-◾Estimated Time = 1 hour.
-◾Acceptance Criteria 1: Animals should spawn in small groups.
-◾Acceptance Criteria 2: More animals should spawn when more light is collected.
-◾Acceptance Critera 3: A variety of animals should spawn, but there should be only one type of animal per group.
-◾Status: Accepted
+* Estimated Time = 1 hour.  
+* Acceptance Criteria 1: Animals should spawn in small groups.  
+* Acceptance Criteria 2: More animals should spawn when more light is collected.  
+* Acceptance Critera 3: A variety of animals should spawn, but there should be only one type of animal per group.   
+* Status: Accepted  
 
 
