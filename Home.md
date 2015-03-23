@@ -9,5 +9,5 @@ The team are:
 <strike>[Conner Williams](https://adventuresingamedevelopment.wordpress.com/)</strike>  
 [Ashley Blake-Hood] (https://ashleyblakehoodgames.wordpress.com/)  
 [James Shapcott] (http://jshapcott.blogspot.co.uk/)  
-[Adam Cane](https://adamcane.com/blog)
+[Adam Cane](https://adamcane.com/blog)  
 [Luke Woodward](https://google.com)  
