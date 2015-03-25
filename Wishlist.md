@@ -253,8 +253,3 @@ Story =
 
 --------
 
-Story = 
-
-    Estimated Time = hrs
-    Acceptance Criteria 1 =
-    Status = Pending
