@@ -10,13 +10,7 @@ Ready Story: As a fantasy gamer, I want the fantasy fauna to look as realistic a
   * Acceptance Criteria 1 = The models end result should resemble the colours the design brief has stated.  
   * Acceptance Criteria 2 = The textures should be as bright as possible to fit the games ‘light’ feel without being bright to look out of place.  
   * Status = Adam
-
-
-As Brandon I want the input controls to be as refined as possible so that playing the game is as simple as it can be and doesn't have too many errors  
-
-    * Estimated Time: 2 hours  
-    * Acceptance Criteria 1: Turning stops when the player reaching the maximum angle  
-    * Status: Ashley    
+   
 
 Play test and report bugs - Luke - 4 hours  
 Create regression test table from test results - Luke - 4 hours  
