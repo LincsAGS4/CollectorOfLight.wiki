@@ -12,19 +12,6 @@ Ready Story: As a fantasy gamer, I want the fantasy fauna to look as realistic a
   * Status = Adam
 
 
-As Sophie I want the UI to have a clear meaning so that I don't have to spend time learning what everything means while playing the game  
-
-    * Estimated time: 2 hours  
-    * Acceptance criteria 1: UI shows gems, light and turn angle  
-    * Status: Ashley  
-
-As Henry I want the gem pickups to record accurately so that I don't score more points than I should be scoring, then I want this displayed on screen.  
-
-    * Estimated Time: 2 hours  
-    * Acceptance Criteria 1: Each gem gives the player one gem point  
-    * Acceptance Criteria 2: Method for getting score and displaying it  
-    * Status: Ashley   
-
 As Brandon I want the input controls to be as refined as possible so that playing the game is as simple as it can be and doesn't have too many errors  
 
     * Estimated Time: 2 hours  
