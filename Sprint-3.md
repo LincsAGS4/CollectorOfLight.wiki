@@ -5,7 +5,7 @@ Story = As a player, I want to hear a large selection of a variety of sound effe
 Estimated time = 4hrs  
   
 Task 1 = continue finding and adding sound effects for us in the game  
-Task 2 = Check audio settings in the software development kit for audio balacing  
+Task 2 = Check audio settings in the software development kit for audio balancing  
 Task 3 = Upload to Github and merge to Master Branch  
   
 Acceptance Criteria 1 = Audio effects are added to the game project  
