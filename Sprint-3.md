@@ -1,8 +1,36 @@
 Story Needed Week 1
 
-Sounds need some adjusting - James - 2 hours  
-Background music - James - 4 hours  
-Testing sound, need test cases and regression tests - James - 2 hours  
+Story = As a player, I want to hear a large selection of a variety of sound effects, and I want to hear different effects for in game events, such as collecting power-ups. I want the audio effects to be in keeping with the overall style and aesthetic of the game, so as to not be immersion breaking or detract from the game play experience 
+
+Estimated time = 4hrs
+
+Task 1 = continue finding and adding sound effects for us in the game
+Task 2 = Check audio settings in the software development kit for audio balacing
+Task 3 = Upload to Github and merge to Master Branch
+
+Acceptance Criteria 1 = Audio effects are added to the game project
+Acceptance Criteria 2 = Audio effects are triggered by the appropriate event
+Acceptance Criteria 3 = Audio effects are balanced for duration, pitch and volume levels
+Acceptance Criteria 4 = Branch uploaded to Github
+Acceptance Criteria 5 = Branch merged to Master Branch
+Status = Completed (James)
+
+Story = As a gamer I want a music soundtrack to accompany the game, to be heard in the background as I play the game. I want the music to be in keeping with the style and aesthetic of the game, and to maintain immersion. I also want to be able to listen to the music when not playing the game.
+
+Estimated time = 4hrs
+
+Task 1 = Compose or find appropriate music for the soundtrack - 2 hrs
+Task 2 = balance the volume of the soundtrack in the game - 1 hr
+Task 3 = Upload the music to a zip file, along side the executable
+Task 4 = Upload the music to a zip file, via an on-line file storage system such as Dropbox or Google Drive
+Task 5 = Upload to Github and Merge with the Master Branch
+
+Acceptance Criteria 1 = Soundtrack is added to the game project
+Acceptance Criteria 2 = Audio plays when the game runs
+Acceptance Criteria 3 = Soundtrack is balanced for duration, pitch and volume levels
+Acceptance Criteria 4 = Branch uploaded to Github
+Acceptance Criteria 5 = Branch merged to Master Branch
+Status = Completed (James)
  
 Ready Story: As a fantasy gamer, I want the fantasy fauna to look as realistic as they within the world they live.   
 * UV map and texture models.  
