@@ -33,11 +33,13 @@ Acceptance Criteria 5 = Branch merged to Master Branch
 Status = Completed (James)  
   
 Ready Story: As a fantasy gamer, I want the fantasy fauna to look as realistic as they within the world they live.   
-* UV map and texture models.  
+
+Task:
+* Learn UV map and texturing through maya, complete main section of ellek models.  
   * Estimated Time = 8hrs  
   * Acceptance Criteria 1 = The models end result should resemble the colours the design brief has stated.  
   * Acceptance Criteria 2 = The textures should be as bright as possible to fit the games ‘light’ feel without being bright to look out of place.  
-  * Status = Adam
+  * Status = Adam (completed)
    
 
 Play test and report bugs - Luke - 4 hours  
