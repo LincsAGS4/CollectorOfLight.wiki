@@ -57,12 +57,13 @@ Story = As an art enthusiast, I want the environment created by the Ellek to be 
  * Acceptance Criteria 1 = Models change color when they spawn  
  * Status = Ashley
 
-Put finished models in to game - Adam - 2 hours  
-Test collisions on models in game - Adam - 2 hours 
 
 Scrum mastering - Luke - 2 hrs
 
 ---
+
+Put finished models in to game - Adam - 2 hours  
+Test collisions on models in game - Adam - 2 hours 
 
 Story Needed Week 3
 
