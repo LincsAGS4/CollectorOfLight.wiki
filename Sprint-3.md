@@ -35,7 +35,7 @@ Status = Completed (James)
 Ready Story: As a fantasy gamer, I want the fantasy fauna to look as realistic as they within the world they live.   
 
 Task:
-* Learn UV map and texturing through maya, complete main section of ellek models.  
+* Learn UV map and texturing through maya, complete main section of ellek model.  
   * Estimated Time = 8hrs  
   * Acceptance Criteria 1 = The models end result should resemble the colours the design brief has stated.  
   * Acceptance Criteria 2 = The textures should be as bright as possible to fit the games ‘light’ feel without being bright to look out of place.  
@@ -48,6 +48,18 @@ Create regression test table from test results - Luke - 4 hours
 ---
 
 Story Needed Week 2
+
+
+Ready Story: As Henry, a game enthusiast, I want the in game models to all fit one style and be bright and colourful.
+
+Task:
+* UV Map and texture remaining models, these include: Ellek head, Piggum, Quirrel, Round fruits, snool.
+  * Estimated Time = 8hrs  
+  * Acceptance Criteria 1 = The models end result should fit the already completed art style.  
+  * Acceptance Criteria 2 = The textures should be as bright as possible to fit the games ‘light’ feel without being bright to look out of place.
+  * Acceptance criteria 3 = textures relatively seamless. 
+  * Status = Adam (ToDo)
+
 
 Animate Ellek - Ashley - 6 hour  
   Task 1 - Running animation - 4 hours  
