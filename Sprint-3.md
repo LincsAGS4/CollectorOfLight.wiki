@@ -41,12 +41,13 @@ Task:
   * Acceptance Criteria 2 = The textures should be as bright as possible to fit the games ‘light’ feel without being bright to look out of place.  
   * Status = Adam (completed)
    
-As Brandon, A Gamer, I want the game to run smoothly and without errors or bugs
-Task: Play test and report bugs
+As Brandon, A Gamer, I want the game to run smoothly and without errors or bugs  
+Task: Play test and report bugs  
+ *Estimated Time: 4 hours    
+Task: Create regression test table from test results  
  *Estimated Time: 4 hours  
-Task: Create regression test table from test results
- *Estimated Time: 4 hours
-   *Status = Luke
+   *Status = Luke  
+
 ---
 
 Story Needed Week 2
