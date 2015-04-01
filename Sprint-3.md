@@ -43,10 +43,10 @@ Task:
    
 As Brandon, A Gamer, I want the game to run smoothly and without errors or bugs  
 Task: Play test and report bugs  
- *Estimated Time: 4 hours    
+ * Estimated Time: 4 hours    
 Task: Create regression test table from test results  
- *Estimated Time: 4 hours  
-   *Status = Luke  
+ * Estimated Time: 4 hours  
+   * Status = Luke  
 
 ---
 
