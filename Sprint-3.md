@@ -69,7 +69,7 @@ Story = As an art enthusiast, I want the environment created by the Ellek to be 
  * Acceptance Criteria 1 = Models change color when they spawn  
  * Status = Ashley
   
-Powerups? - Ashley
+Powerups - 6 hrs - Ashley
 
 
 Scrum mastering - Luke - 2 hrs
