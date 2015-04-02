@@ -68,7 +68,8 @@ Story = As an art enthusiast, I want the environment created by the Ellek to be 
  * Estimated Time = 2 hrs  
  * Acceptance Criteria 1 = Models change color when they spawn  
  * Status = Ashley
-  
+
+Implement Power Ups - 4 hrs - Ashley  
 Display active power up - 2 hrs - Ashley
 
 
