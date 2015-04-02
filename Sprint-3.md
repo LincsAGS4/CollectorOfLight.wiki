@@ -63,13 +63,28 @@ Task:
   * Acceptance criteria 3 = textures relatively seamless. 
   * Status = Adam (ToDo)
 
-Story = As an art enthusiast, I want the environment created by the Ellek to be vivid and alive in contrast to the barren landscape, so that I have another reason to progress as the world becomes more visually appealing. (Adjust colors on spawn)  
+As an art enthusiast, I want the environment created by the Ellek to be vivid and alive in contrast to the barren landscape, so that I have another reason to progress as the world becomes more visually appealing.  
 
- * Estimated Time = 2 hrs  
+ * Estimated Time = 4 hrs  
  * Acceptance Criteria 1 = Models change color when they spawn  
  * Status = Ashley
 
-Implement Power Ups - 4 hrs - Ashley  
+As Brandon I want the screen to change colour depending on what pickup I have so that I can easily visualise what boosts I currently have.  
+
+ * Estimated Time = 2 hrs
+ * Acceptance Criteria 1 = Screen colour changes to correspond to pickup colour
+ * Status = Ashley
+
+As Sophie I want an easy to understand tutorial at the start of the game so that I can pick the game up and play it without any issues.
+
+ * Estimated Time = 2 hrs
+ * Acceptance Criteria 1 = Tutorial runs before the game starts
+ * Acceptance Criteria 2 = Tutorial tells the user what the power ups are
+ * Acceptance Criteria 3 = Tutorial tells automatically starts the game once it has been shown
+ * Status = Ashley
+
+ 
+Start game tutorial - 2 hrs - Ashley 
 Display active power up - 2 hrs - Ashley
 
 
