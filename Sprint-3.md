@@ -68,11 +68,7 @@ Animate Ellek - Ashley - 6 hour
   Task 1 - Running animation - 4 hours  
   Task 2 - Ragdolling Animation - 2 hours  
 Test animations - Ashley - 2 hours  
-Story = As an art enthusiast, I want the environment created by the Ellek to be vivid and alive in contrast to the barren landscape, so that I have another reason to progress as the world becomes more visually appealing. (Adjust colors on spawn)  
 
- * Estimated Time = 2 hrs  
- * Acceptance Criteria 1 = Models change color when they spawn  
- * Status = Ashley
 
 
 Scrum mastering - Luke - 2 hrs
@@ -84,6 +80,11 @@ Test collisions on models in game - Adam - 2 hours
 
 Story Needed Week 3
 
+Story = As an art enthusiast, I want the environment created by the Ellek to be vivid and alive in contrast to the barren landscape, so that I have another reason to progress as the world becomes more visually appealing. (Adjust colors on spawn)  
+
+ * Estimated Time = 2 hrs  
+ * Acceptance Criteria 1 = Models change color when they spawn  
+ * Status = Ashley
 
 
 Story = As a fan of all things music I would like a digital download of the soundtrack used within the game available for download.
