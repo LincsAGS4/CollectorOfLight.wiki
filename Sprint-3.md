@@ -92,9 +92,17 @@ Display active power up - 2 hrs - Ashley
 Scrum mastering - Luke - 2 hrs
 
 ---
+As Henry I want all of the characters and models within the game to fit the style and work as intended throughout.
+Task 1:
+  * Acceptance Criteria 1 = Textured and UV models, including the assets that make these are in appropriate locations within the project
+  * Acceptance Criteria 2 = prefabs have been created and saved of each final version.
+Task 2:
+  * Acceptance criteria 1 = test all models can be replaced with new versions without effecting gameplay.
+  * Acceptance criteria 2 = specifically test for collision errors
+  * Status = Adam (ToDo)
 
-Put finished models in to game - Adam - 2 hours  
-Test collisions on models in game - Adam - 2 hours 
+Put finished models in to game - Adam - 4 hours  
+Test collisions on models in game - Adam - 4 hours 
 
 Story Needed Week 3
 
