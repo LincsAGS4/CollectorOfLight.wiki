@@ -101,8 +101,6 @@ Task 2:
   * Acceptance criteria 2 = specifically test for collision errors
   * Status = Adam (ToDo)
 
-Put finished models in to game - Adam - 4 hours  
-Test collisions on models in game - Adam - 4 hours 
 
 Story Needed Week 3
 
