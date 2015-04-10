@@ -98,7 +98,6 @@ Task 1:
   * Acceptance Criteria 2 = prefabs have been created and saved of each final version.
 Task 2:
   * Acceptance criteria 1 = test all models can be replaced with new versions without effecting gameplay.
-  * Acceptance criteria 2 = specifically test for collision errors
   * Status = Adam (ToDo)
 
 
